@@ -23,12 +23,6 @@
             "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
             "mobiuslabsgmbh/faster-whisper-large-v3-turbo"
         ],
-        "vip_styles": [
-            "oil",
-            "bleistift",
-            "aquarell",
-            "point"
-        ],
         "image_models": [
             "stabilityai/stable-diffusion-2"
         ],

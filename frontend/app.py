@@ -3011,7 +3011,7 @@ def create_app():
                     vip_output_text = gr.Textbox(value="",visible=False)
                     
                 with gr.Row(visible=True) as row_vip_style:
-                    vip_style=gr.Dropdown(DEFAULT_VIP_STYLES, label="Stil", info="Stil auswählen")
+                    vip_style=gr.Dropdown(["oil","bleistift","aquarell","point"], label="Stil", info="Stil auswählen")
                     
                 with gr.Row(visible=False) as row_video_generate:
                     btn_vip_generate = gr.Button("ERSTELLEN", variant="primary")
