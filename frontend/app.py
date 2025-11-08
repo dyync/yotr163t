@@ -72,9 +72,6 @@ DEFAULT_PROMPT = "You are a merchant on the Silk Road in the 13th century. Write
 DEFAULT_IMAGE = f'/usr/src/app/video/dragon.png'
 DEFAULT_VIDEO = f'/usr/src/app/video/napoli.mp4'
 
-
-DEFAULT_VIP_STYLES = defaults_frontend['vip_styles']
-
 REQUEST_TIMEOUT = 300
 
 def wait_for_backend():
@@ -2577,7 +2574,6 @@ def create_app():
         fish_state = gr.State([])
         xoo_fish_state = gr.State([])
         container_state = gr.State(value=[])
-        global DEFAULT_VIP_STYLES
 
         async def get_fish():
             global GLOBAL_FISH
